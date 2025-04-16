@@ -155,3 +155,17 @@ Y ≈ 11.99 + 30.08 = 42.07 juta
 
 ## Hasil Visualisasi 
 
+![image](https://github.com/candrayu/TugasVinix7/blob/main/WhatsApp%20Image%202025-04-16%20at%2020.43.55_96c25ce1.jpg)
+
+
+📈 Interpretasi Grafik
+
+Titik-titik biru menunjukkan data aktual penjualan berdasarkan jumlah iklan dari tahun ke tahun.
+
+Garis merah merupakan hasil regresi linear yang memodelkan hubungan antara jumlah iklan dan penjualan.
+
+Terlihat bahwa seluruh titik data sangat dekat dengan garis regresi, yang mengindikasikan bahwa model regresi sangat akurat dalam memprediksi penjualan.
+
+Tren garis menunjukkan bahwa semakin besar jumlah iklan (dalam juta), maka penjualan juga meningkat secara signifikan.
+
+Dengan kata lain, grafik ini mendukung kesimpulan statistik sebelumnya bahwa jumlah iklan memiliki pengaruh positif dan signifikan terhadap penjualan.
