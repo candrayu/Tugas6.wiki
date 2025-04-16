@@ -1,6 +1,3 @@
-Contoh perusahaan sukses menerapkan Business Intelligence (BI):
-
----
 
 ## ✅ **Studi Kasus: Tokopedia (Industri: E-commerce)**
 
@@ -51,4 +48,3 @@ Tokopedia adalah contoh nyata dari e-commerce yang sukses memanfaatkan BI untuk:
 - Meningkatkan kepuasan pelanggan
 - Mengambil keputusan bisnis yang strategis dan berbasis data
 
-Kalau kamu mau contoh dari industri lain (kayak UMKM, kesehatan, pendidikan, dll.), tinggal bilang aja!
