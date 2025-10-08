@@ -27,3 +27,16 @@ gantt
 
     section Penyusunan Laporan Akhir
     Penyusunan Laporan & Refleksi Hasil          :a7, 15-12-2025, 27d
+
+
+
+
+## 📱 Instagram Akademik
+### Periode: Maret 2023 – September 2025
+
+| Jenis Konten | Jumlah | Rincian |
+|---------------|---------|---------|
+| Story | 1.046 | - |
+| Postingan | 195 | Carousel IG: 103<br>Gambar IG: 74<br>Reel IG: 18 |
+| **Total Konten** | **1.241** |  |
+
