@@ -28,7 +28,7 @@ gantt
     section Penyusunan Laporan Akhir
     Penyusunan Laporan & Refleksi Hasil          :a7, 15-12-2025, 27d
 
-
+```
 
 
 ## 📱 Instagram Akademik
